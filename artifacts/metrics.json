@@ -1,0 +1,47 @@
+{
+  "n_train": 1920,
+  "n_test": 480,
+  "models": {
+    "decision_tree_baseline": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    },
+    "random_forest": {
+      "accuracy": 1.0,
+      "macro_f1": 1.0
+    }
+  },
+  "random_forest_per_class": {
+    "dos_burst": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 115.0
+    },
+    "normal": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 268.0
+    },
+    "probe_scan": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 97.0
+    },
+    "accuracy": 1.0,
+    "macro avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 480.0
+    },
+    "weighted avg": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1-score": 1.0,
+      "support": 480.0
+    }
+  }
+}
